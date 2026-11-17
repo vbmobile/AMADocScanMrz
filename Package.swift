@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "AMADocScanMrz",
             url: "https://vbmobileidstorage.blob.core.windows.net/ios/AMADocScanMrz/AMADocScanMrz-4.2.0.zip",
-            checksum: "adedb0944bdcec4522046aa422fc3402d3999631771b94e51fc7433f4cf9cb0d"
+            checksum: "bbf77a1ef14164661d00c4bb52bfefe4cb62619b130cff3fd29cc962257bad7a"
         ),
         .target(
             name: "AMADocScanMrzWrapper",

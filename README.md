@@ -33,7 +33,7 @@ Add the dependency to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/vbmobile/AMADocScanMrz")
+    .package(url: "https://github.com/vbmobile/AMADocScanMrz", .upToNextMinor(from: "4.2.0"))
 ]
 ```
 

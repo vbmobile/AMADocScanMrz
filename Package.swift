@@ -13,14 +13,14 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(url: "https://github.com/vbmobile/AMADocModel", .upToNextMinor(from: "4.3.0")),
-        .package(url: "https://github.com/vbmobile/AMADocScanner", .upToNextMinor(from: "5.0.2"))
+        .package(url: "https://github.com/vbmobile/AMADocModel", .upToNextMinor(from: "4.4.0")),
+        .package(url: "https://github.com/vbmobile/AMADocScanner", .upToNextMinor(from: "5.1.0"))
     ],
     targets: [
         .binaryTarget(
             name: "AMADocScanMrz",
-            url: "https://vbmobileidstorage.blob.core.windows.net/ios/AMADocScanMrz/AMADocScanMrz-4.2.0.zip",
-            checksum: "bbf77a1ef14164661d00c4bb52bfefe4cb62619b130cff3fd29cc962257bad7a"
+            url: "https://vbmobileidstorage.blob.core.windows.net/1a-ios/AMADocScanMrz/AMADocScanMrz-4.3.0.zip",
+            checksum: "7e8a3f16cb86f6bb7d09f6e5a3884c5acc6f1bc3422364af911d901f062b961e"
         ),
         .target(
             name: "AMADocScanMrzWrapper",
